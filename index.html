@@ -135,19 +135,20 @@
           var theme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
           document.documentElement.setAttribute('data-theme', theme);
           document.querySelector('meta[name="color-scheme"]').content = theme;
+          document.documentElement.setAttribute('data-liquid-glass', localStorage.getItem('mdsync_liquid_glass') === 'off' ? 'off' : 'on');
         } catch(e) {}
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-DeUc81UE.js"></script>
+    <script type="module" crossorigin src="./assets/index-sl4heyyN.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-WkwZ5CU-.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-charts-WVtqQaOC.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-charts-Dxsr8ZR3.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-core-xfH0JkbN.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-react-BI6iVqY8.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-CUV8PGKn.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-gis-B7yOcnui.js">
     <link rel="stylesheet" crossorigin href="./assets/vendor-gis-BcsP_QXj.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-D8eAzrBI.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-ClO8wCSp.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
